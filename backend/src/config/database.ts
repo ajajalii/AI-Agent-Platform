@@ -2,6 +2,7 @@ import { PrismaClient } from "@prisma/client";
 import { PrismaPg } from "@prisma/adapter-pg";
 import { env } from "./env";
 
+
 const globalForPrisma = globalThis as unknown as { prisma: PrismaClient };
 
 function normalizeDatabaseUrl(connectionString: string) {
