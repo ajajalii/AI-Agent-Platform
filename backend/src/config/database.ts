@@ -9,6 +9,8 @@ function normalizeDatabaseUrl(connectionString: string) {
   try {
     const url = new URL(connectionString);
     const sslMode = url.searchParams.get("sslmode");
+    
+
 
     if (
       sslMode === "prefer" ||
