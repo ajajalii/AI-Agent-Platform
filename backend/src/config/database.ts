@@ -25,6 +25,7 @@ function normalizeDatabaseUrl(connectionString: string) {
   return connectionString;
 }
 
+
 const adapter = new PrismaPg({
   connectionString: normalizeDatabaseUrl(env.DATABASE_URL),
 });
